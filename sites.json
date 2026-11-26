@@ -1,7 +1,15 @@
 {
   "format": "mwb-sites",
   "version": 2,
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-11-26",
   "说明": "社区维护的公开中转站清单，只包含站点名称、地址、类型与充值比例，不包含任何账号密码。",
-  "sites": []
+  "sites": [
+    {
+      "name": "YisamaAPI",
+      "baseUrl": "https://api.yisama.asia",
+      "kind": "NewApi",
+      "rechargeRate": 1,
+      "note": "运营方自荐。公开价目：https://api.yisama.asia/pricing 。模型费用按所选模型和计费分组计算；1元:1刀"
+    }
+  ]
 }

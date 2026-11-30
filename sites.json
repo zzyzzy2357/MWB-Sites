@@ -1,7 +1,7 @@
 {
   "format": "mwb-sites",
   "version": 2,
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "说明": "社区维护的公开中转站清单，只包含站点名称、地址、类型与充值比例，不包含任何账号密码。",
   "sites": [
     {
@@ -10,6 +10,13 @@
       "kind": "NewApi",
       "rechargeRate": 1,
       "note": "运营方自荐。公开价目：https://api.yisama.asia/pricing 。模型费用按所选模型和计费分组计算；1元:1刀"
+    },
+    {
+      "name": "北洛API",
+      "baseUrl": "https://beiluoxi.xyz",
+      "kind": "Generic",
+      "rechargeRate": 1.0,
+      "note": "站方提交。开发者可通过兼容 OpenAI 的接口调用多家模型，支持每日签到。充值比例字段按本目录未知值约定填写，实际价格按模型和分组，以官网价目为准。"
     }
   ]
 }

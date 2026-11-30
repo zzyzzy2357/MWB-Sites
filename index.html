@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>度量衡 · 公共站点库</title>
+  <style>
+    :root { color-scheme: light; --bg:#f3eee3; --card:#fffdf8; --ink:#282820; --muted:#716e64; --line:#e6dccb; --accent:#bc4b31; --soft:#f8f3e9; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.8 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif; }
+    .langbar { position:sticky; top:0; z-index:2; display:flex; justify-content:center; gap:8px; padding:12px; background:#fffdf8ed; border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
+    button { border:1px solid #ddcdb7; border-radius:20px; background:var(--card); color:#48453d; padding:8px 18px; font:600 14px system-ui,sans-serif; cursor:pointer; }
+    button[aria-pressed="true"] { color:#fff; background:var(--accent); border-color:var(--accent); }
+    .shell { max-width:1000px; margin:28px auto; padding:0 20px; }
+    article { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:44px 64px; box-shadow:0 14px 44px #59452812; }
+    h1,h2 { line-height:1.35; } h1 { font-size:2.2rem; } h2 { margin-top:2em; padding-bottom:.35em; border-bottom:1px solid var(--line); font-size:1.4rem; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    code { overflow-wrap:anywhere; background:var(--soft); padding:2px 5px; border-radius:5px; }
+    .lead { color:var(--muted); font-size:1.08rem; }
+    .notice { margin:18px 0; padding:12px 16px; border-left:4px solid var(--accent); background:var(--soft); border-radius:8px; }
+    .links { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 16px; margin:16px 0 28px; }
+    .center { text-align:center; }
+    [hidden] { display:none !important; }
+    @media(max-width:680px) { .shell { margin:12px auto; padding:0 10px; } article { padding:26px 20px; border-radius:14px; } h1 { font-size:1.8rem; } }
+  </style>
+</head>
+<body>
+  <nav class="langbar" aria-label="Language">
+    <button id="zhButton" type="button" aria-controls="zh" aria-pressed="true" lang="zh-CN">简体中文</button>
+    <button id="enButton" type="button" aria-controls="en" aria-pressed="false" lang="en">English</button>
+  </nav>
+  <main class="shell"><article>
+    <section id="zh" aria-labelledby="zhButton">
+      <header class="center"><h1>度量衡 · 公共站点库</h1><p class="lead"><strong>供 MWB 用户自愿订阅的社区站点目录</strong></p><div class="links"><a href="https://github.com/zzyzzy2357/MWB-Sites/blob/main/README.md">中文说明</a><a href="https://github.com/zzyzzy2357/MWB-Sites/blob/main/README.en.md">English</a><a href="https://github.com/zzyzzy2357/MWB">MWB 主项目</a></div></header>
+      <h2>这是什么</h2><p>本仓库维护一份可由度量衡（MWB）主动拉取的 JSON 站点目录，帮助用户省去逐个录入公开站点地址的步骤。它是<strong>可选订阅源</strong>，不是软件内置站点清单；不订阅也可以自行添加站点。</p><p class="notice">收录仅表示条目由社区提交并通过格式与重复检查，不代表作者推荐或保证价格、可用性、服务质量、资金安全或合规性。</p>
+      <h2>如何订阅</h2><p>在 MWB 中选择「一键拉取公共库站点」，确认推荐地址后拉取；也可以在设置中填写地址：</p><p><code>https://raw.githubusercontent.com/zzyzzy2357/MWB-Sites/main/sites.json</code></p><p>国内访问 Raw 不稳时可使用 CDN 地址：<code>https://cdn.jsdelivr.net/gh/zzyzzy2357/MWB-Sites@main/sites.json</code>。CDN 更新可能延迟。</p>
+      <h2>目录与隐私</h2><p>每条记录只包含公开站点入口及基础适配信息，例如名称、网址、接口类型、充值比例和备注。目录不需要、也不得包含账号、密码、Cookie、访问令牌、API Key、余额、个人收藏或其他登录凭据。</p>
+      <h2>提交与维护</h2><p>可通过 MWB 站点卡片的「分享到公共站点库」提交，也可使用 <a href="https://github.com/zzyzzy2357/MWB-Sites/issues/new/choose">GitHub 站点提交表单</a>或 Pull Request。自动化仅校验允许字段、网址格式、主机名并跳过重复项；通过后写入 <code>sites.json</code>。这不是人工安全审查、价格验证或可用性监控。</p><p>发现失效、重复、无关、误导或不适当条目，请在 <a href="https://github.com/zzyzzy2357/MWB-Sites/issues">Issues</a> 中提供域名和原因。公开讨论中不要贴账号、密码、Cookie 或密钥。</p>
+      <h2>许可与风险提示</h2><p>公开站点信息按 CC0 方式提供复用。收录不构成推荐；请自行核对站点条款、价格与风险，充值或调用前先小额测试。MWB 和本站点库不托管服务、不处理交易，也不为任何站点背书。</p>
+      <h2>打赏支持</h2><p>公共站点库和 MWB 均免费。若希望支持持续维护，请前往 <a href="https://github.com/zzyzzy2357/MWB#打赏支持">MWB 项目说明的「打赏支持」</a>查看方式；完全自愿，不影响使用。</p>
+    </section>
+    <section id="en" aria-labelledby="enButton" hidden>
+      <header class="center"><h1>MWB · Community Site Directory</h1><p class="lead"><strong>An optional, community-maintained directory for MWB users</strong></p><div class="links"><a href="https://github.com/zzyzzy2357/MWB-Sites/blob/main/README.md">简体中文</a><a href="https://github.com/zzyzzy2357/MWB-Sites/blob/main/README.en.md">English</a><a href="https://github.com/zzyzzy2357/MWB">MWB application</a></div></header>
+      <h2>What this repository is</h2><p>This repository maintains a JSON directory that Du Liang Heng (MWB) users may choose to fetch, so they do not have to enter every public site address manually. It is an <strong>optional subscription source</strong>, not a site list bundled with the application. You may add sites yourself without subscribing.</p><p class="notice">Inclusion means only that an entry was submitted by the community and passed basic format and duplicate checks. It is not an endorsement or a guarantee of price accuracy, availability, quality, financial safety, or compliance.</p>
+      <h2>Subscribe</h2><p>In MWB, choose “Fetch public site directory” and confirm the recommended source, or enter this URL in Settings:</p><p><code>https://raw.githubusercontent.com/zzyzzy2357/MWB-Sites/main/sites.json</code></p><p>If Raw access is unreliable, use the CDN URL <code>https://cdn.jsdelivr.net/gh/zzyzzy2357/MWB-Sites@main/sites.json</code>. CDN updates may be delayed.</p>
+      <h2>Directory contents and privacy</h2><p>Each record contains only public endpoint and basic adapter information, such as a name, URL, API type, recharge ratio, and note. Never include accounts, passwords, cookies, access tokens, API keys, balances, personal favorites, or other sign-in credentials.</p>
+      <h2>Submit and maintain entries</h2><p>Submit through “Share to public site directory” in an MWB site card, the <a href="https://github.com/zzyzzy2357/MWB-Sites/issues/new/choose">GitHub submission form</a>, or a Pull Request. Automation checks allowed fields, URL syntax, and the hostname, skips duplicates, and writes valid submissions to <code>sites.json</code>. It is not a human security review, price verification, or availability monitor.</p><p>Report unavailable, duplicated, unrelated, misleading, or inappropriate entries in <a href="https://github.com/zzyzzy2357/MWB-Sites/issues">Issues</a> with the domain and reason. Do not post credentials or keys publicly.</p>
+      <h2>License and safety</h2><p>Public site-directory information is offered under CC0 for reuse. Inclusion is not an endorsement. Check each site's terms, prices, and risks yourself, and test with a small amount before recharging or using it. Neither MWB nor this directory hosts relay services, processes payments, or endorses listed sites.</p>
+      <h2>Support the project</h2><p>The directory and MWB are free. To support ongoing maintenance, see <a href="https://github.com/zzyzzy2357/MWB/blob/main/README.en.md#support-the-project">“Support the project” in the MWB description</a>. Contributions are voluntary and do not affect access.</p>
+    </section>
+  </article></main>
+  <script>
+    const zh = document.getElementById("zh");
+    const en = document.getElementById("en");
+    const zhButton = document.getElementById("zhButton");
+    const enButton = document.getElementById("enButton");
+    function selectLanguage(language) {
+      const english = language === "en";
+      zh.hidden = english; en.hidden = !english;
+      zhButton.setAttribute("aria-pressed", String(!english));
+      enButton.setAttribute("aria-pressed", String(english));
+      document.documentElement.lang = english ? "en" : "zh-CN";
+      document.title = english ? "MWB · Community Site Directory" : "度量衡 · 公共站点库";
+    }
+    zhButton.addEventListener("click", () => selectLanguage("zh"));
+    enButton.addEventListener("click", () => selectLanguage("en"));
+  </script>
+</body>
+</html>
